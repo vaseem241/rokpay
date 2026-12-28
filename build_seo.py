@@ -38,6 +38,8 @@ for s in services:
 {MANDATE}
 <p class="small">Set a free renewal reminder on the <a href="../index.html">RokPay home page</a> so the next trial or annual plan never surprises you.</p>
 </main><footer>Independent informational directory. All trademarks belong to their respective owners. Not affiliated with NPCI, PhonePe, Google Pay, Paytm, BHIM or {esc(s['name'])}. General information only, not financial advice.</footer>
+<script src="../analytics.js"></script>
+<script>window.addEventListener('load',function(){{if(window.rokpayTrack)rokpayTrack('guide_open',{{service_id:'{s['id']}',category:'{s['category']}'}});}});</script>
 </body></html>"""
     (ROOT/"pages"/f"cancel-{s['id']}.html").write_text(page)
     manifest.append({"id":s["id"],"name":s["name"],"url":f"{BASE}pages/cancel-{s['id']}.html"})
