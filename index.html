@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RokPay — Cancel UPI AutoPay & Subscriptions in India</title>
+<meta name="description" content="Free dual-layer guides to cancel Indian subscriptions: cancel at the merchant AND revoke the UPI AutoPay mandate. Browser-only renewal reminders, no login, no bank details.">
+<link rel="canonical" href="https://vaseem241.github.io/rokpay/">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div class="wrap" style="padding:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+<span class="brand">RokPay</span><span class="badge">🔒 100% Browser-Only. Nothing you type leaves your device.</span></div></header>
+<main class="wrap">
+<section class="hero"><h1>Stop unwanted <span style="color:var(--accent)">UPI AutoPay</span> &amp; subscriptions</h1>
+<p class="muted">Revoking a mandate in PhonePe/GPay alone does <strong>not</strong> cancel the merchant contract — and cancelling at the merchant alone may leave the mandate alive. RokPay shows both layers, free, with official links.</p>
+<div class="controls"><input id="search" type="search" placeholder="Search Netflix, Hotstar, Cult.fit, Adobe…" aria-label="Search services">
+<select id="catFilter" aria-label="Category"><option value="">All categories</option></select>
+<select id="diffFilter" aria-label="Difficulty"><option value="">Any difficulty</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div>
+<p class="small muted" id="count"></p></section>
+<section id="grid" class="grid" aria-live="polite"></section>
+
+<section class="panel"><h2>⏰ Free renewal reminder (.ics)</h2>
+<p class="muted">Pick the next billing date — we generate a calendar file that alerts you <strong>3 days before</strong>. Works on iPhone, Android, Google Calendar and Outlook. Generated in your browser; nothing is uploaded.</p>
+<div class="form"><input id="icsName" placeholder="Service (e.g. Hotstar)"><input id="icsAmount" type="number" min="0" placeholder="Amount (₹)"><input id="icsDate" type="date"><button id="icsBtn">Download .ICS alert</button></div></section>
+
+<section class="panel"><h2>💰 Savings calculator</h2>
+<p class="muted">Add the monthly subscriptions you plan to cancel and see your yearly saving.</p>
+<div class="form"><input id="saveName" placeholder="Service name"><input id="saveAmount" type="number" min="0" placeholder="₹ per month"><button id="saveAdd" class="secondary">Add</button></div>
+<ul id="saveList"></ul><p id="saveTotal"></p>
+<div class="row"><a id="waShare" class="btn" target="_blank" rel="noopener noreferrer nofollow" href="https://wa.me/?text=Cancel%20unwanted%20UPI%20AutoPay%20subscriptions%20with%20RokPay%3A%20https%3A%2F%2Fvaseem241.github.io%2Frokpay%2F">Share on WhatsApp</a></div></section>
+
+<section class="panel"><h2>How the dual-layer kill-switch works</h2>
+<ol><li><strong>Layer 1 — Merchant:</strong> cancel inside the service so the contract ends and no dues pile up.</li>
+<li><strong>Layer 2 — UPI mandate:</strong> revoke AutoPay in PhonePe / Google Pay / Paytm / BHIM, or check NPCI UPI Help, so the bank debit stops.</li>
+<li><strong>Layer 3 — Reminder:</strong> set a calendar alert 3 days before any trial or annual renewal.</li></ol>
+<p class="small">RokPay never asks for UPI IDs, bank accounts, card numbers or OTPs. Anyone asking for those to "cancel" a subscription is not us.</p></section>
+</main>
+<dialog id="modal"></dialog>
+<footer>Independent informational directory. All trademarks belong to their respective owners. We are not affiliated with NPCI, PhonePe, Google Pay, Paytm, BHIM or any listed merchant. Steps are general guidance — always confirm on the official page. <a href="privacy.html">Privacy</a></footer>
+<script src="data/services.js"></script><script src="app.js"></script>
+</body></html>
