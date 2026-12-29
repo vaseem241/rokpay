@@ -159,6 +159,13 @@ function matchService(desc){
       return {id:id,name:svc?svc.name:id};
     }
   }
+  if(typeof SERVICES!=='undefined'){
+    for(var j=0;j<SERVICES.length;j++){
+      var nm=SERVICES[j].name.toLowerCase().replace(/\(.*?\)/g,'').trim();
+      var first=nm.split(/[^a-z0-9]+/)[0];
+      if(first.length>3&&d.indexOf(first)>=0)return {id:SERVICES[j].id,name:SERVICES[j].name};
+    }
+  }
   return null;
 }
 function frequencyLabel(days){

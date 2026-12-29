@@ -7,10 +7,10 @@
 - NEVER ask for UPI IDs, bank accounts, card numbers, OTPs, passwords or logins — in UI, copy or forms.
 - No payment/affiliate links until owner approves, disclosures are added, and links are verified. No earnings claims.
 - Outbound links: rel="noopener noreferrer nofollow", target="_blank".
-- Everything client-side; no PII collection, no invasive trackers. Privacy page must stay truthful if analytics are added.
+- Everything client-side; no PII collection. GA4 analytics always on (owner decision 2026-12-29, no consent banner); never send typed search text, statement data, amounts, dates or personal data to analytics. Privacy page must stay truthful.
 
 ## Data schema (data/services.js)
-{id, name, category (OTT|Delivery|Fitness|EdTech|News|SaaS|Telecom), difficulty (Easy|Medium|Hard), cancel_url (https or null), support_email (or null), refund_policy, steps_merchant[], last_verified (YYYY-MM-DD)}
+{id, name, category (OTT|Music|Delivery|Fitness|EdTech|News|SaaS|Telecom|Gaming|Cloud|Finance|Shopping|Travel|Matrimony|Jobs), difficulty (Easy|Medium|Hard), cancel_url (https or null), support_email (or null), refund_policy, steps_merchant[], last_verified (YYYY-MM-DD)}
 Record the official source for every entry in SOURCES.md.
 
 ## Workflow

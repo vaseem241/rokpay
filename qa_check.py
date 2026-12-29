@@ -6,7 +6,7 @@ errors=[];warnings=[]
 src=(ROOT/"data/services.js").read_text()
 m=re.search(r"const SERVICES\s*=\s*(\[.*\]);?\s*$",src,re.S)
 services=json.loads(m.group(1)) if m else []
-if len(services)<25: errors.append(f"Only {len(services)} services (<25)")
+if len(services)<100: errors.append(f"Only {len(services)} services (<100)")
 ids=set();cats=set()
 REQ=["id","name","category","difficulty","cancel_url","support_email","refund_policy","steps_merchant","last_verified"]
 for s in services:
@@ -19,7 +19,7 @@ for s in services:
     if s["support_email"] and "@" not in s["support_email"]: errors.append(f"{s['id']}: bad email")
     if len(s["steps_merchant"])<2: errors.append(f"{s['id']}: too few steps")
     if not (ROOT/"pages"/f"cancel-{s['id']}.html").exists(): errors.append(f"{s['id']}: page not generated (run build_seo.py)")
-for c in ["OTT","Delivery","Fitness","EdTech","News","SaaS","Telecom"]:
+for c in ["OTT","Music","Delivery","Fitness","EdTech","News","SaaS","Telecom","Gaming","Cloud","Finance"]:
     if c not in cats: warnings.append(f"category missing: {c}")
 for f in ["index.html","autopay-check.html","autopay.js","styles.css","app.js","analytics.js","googlebd0121be29c00c77.html","privacy.html","404.html","robots.txt","README.md","AGENTS.md","SOURCES.md","sitemap.xml",".github/workflows/deploy.yml"]:
     if not (ROOT/f).exists(): errors.append(f"missing file {f}")
