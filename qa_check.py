@@ -21,10 +21,10 @@ for s in services:
     if not (ROOT/"pages"/f"cancel-{s['id']}.html").exists(): errors.append(f"{s['id']}: page not generated (run build_seo.py)")
 for c in ["OTT","Delivery","Fitness","EdTech","News","SaaS","Telecom"]:
     if c not in cats: warnings.append(f"category missing: {c}")
-for f in ["index.html","styles.css","app.js","analytics.js","googlebd0121be29c00c77.html","privacy.html","404.html","robots.txt","README.md","AGENTS.md","SOURCES.md","sitemap.xml",".github/workflows/deploy.yml"]:
+for f in ["index.html","autopay-check.html","autopay.js","styles.css","app.js","analytics.js","googlebd0121be29c00c77.html","privacy.html","404.html","robots.txt","README.md","AGENTS.md","SOURCES.md","sitemap.xml",".github/workflows/deploy.yml"]:
     if not (ROOT/f).exists(): errors.append(f"missing file {f}")
 banned=["scam","YOUR_","aff=","rzp.io"]
-for p in list(ROOT.glob("*.html"))+list((ROOT/"pages").glob("*.html"))+[ROOT/"app.js",ROOT/"data/services.js"]:
+for p in list(ROOT.glob("*.html"))+list((ROOT/"pages").glob("*.html"))+[ROOT/"app.js",ROOT/"autopay.js",ROOT/"data/services.js"]:
     t=p.read_text().lower()
     for b in banned:
         if b.lower() in t: errors.append(f"{p.name}: banned string '{b}'")

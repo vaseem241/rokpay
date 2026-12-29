@@ -51,7 +51,10 @@
     ics_download: [],
     email_copy: [],
     whatsapp_share: [],
-    savings_calc: []
+    savings_calc: [],
+    autopay_check_open: [],
+    wizard_app_select: ["app"],
+    statement_scan: []
   };
   window.rokpayTrack = function (name, params) {
     if (stored() !== "granted" || !loaded) { return; }

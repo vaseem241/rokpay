@@ -43,7 +43,7 @@ for s in services:
 </body></html>"""
     (ROOT/"pages"/f"cancel-{s['id']}.html").write_text(page)
     manifest.append({"id":s["id"],"name":s["name"],"url":f"{BASE}pages/cancel-{s['id']}.html"})
-urls=[BASE,BASE+"privacy.html"]+[x["url"] for x in manifest]
+urls=[BASE,BASE+"autopay-check.html",BASE+"privacy.html"]+[x["url"] for x in manifest]
 sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{u}</loc></url>\n" for u in urls)+"</urlset>\n"
 (ROOT/"sitemap.xml").write_text(sitemap)
 (ROOT/"data/pages_manifest.json").write_text(json.dumps(manifest,indent=2))

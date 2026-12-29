@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Check Active UPI AutoPay Mandates & Find Forgotten Subscriptions | RokPay</title>
+<meta name="description" content="See all active UPI AutoPay mandates in PhonePe, Google Pay, Paytm, BHIM or your bank app, revoke the ones you forgot, and scan a bank statement in your browser to find recurring debits. No login, no bank details, nothing uploaded.">
+<link rel="canonical" href="https://vaseem241.github.io/rokpay/autopay-check.html">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I see all my active UPI AutoPay mandates?","acceptedAnswer":{"@type":"Answer","text":"Open your UPI app: Google Pay profile photo then Autopay then Live tab; PhonePe profile then Autopay Settings; Paytm profile then UPI and Payment Settings then Automatic UPI Payments; BHIM Mandates section; or your bank app under UPI then Mandates. NPCI MyUPI / UPI Help also shows mandates together."}},{"@type":"Question","name":"Can a website show my AutoPay list if I enter my mobile number?","acceptedAnswer":{"@type":"Answer","text":"No. Only your bank and UPI app can see your mandates. Never share your mobile number, UPI PIN or OTP with a website that promises to list or cancel your AutoPay."}},{"@type":"Question","name":"Why is a subscription debit not in my UPI AutoPay list?","acceptedAnswer":{"@type":"Answer","text":"Card e-mandates and bank NACH mandates do not appear in the UPI AutoPay list. Check your bank statement for recurring debits and cancel those with the merchant and your bank."}}]}</script>
+</head>
+<body>
+<header><div class="wrap" style="padding:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+<a class="brand" href="index.html" style="text-decoration:none">RokPay</a><span class="badge">🔒 100% Browser-Only. Nothing you type or upload is sent anywhere; optional analytics only with your consent.</span></div></header>
+<main class="wrap">
+<p><a href="index.html">← All cancellation guides</a></p>
+<section class="hero"><h1>🔎 AutoPay Check: find every <span style="color:var(--accent)">active mandate</span> you forgot</h1>
+<p class="muted">Only your bank and UPI app can see your mandates — no website can list them from your mobile number, and you should never share your number, UPI PIN or OTP with one that promises to. This free wizard takes you to the exact screen in <strong>your</strong> app in under a minute, then helps you revoke what you don't want.</p></section>
+
+<section class="panel" id="wizard"><h2>Step 1 — Which app do you use?</h2>
+<div class="row" id="appBtns" role="group" aria-label="Choose your UPI app"></div>
+<div id="wizardOut" aria-live="polite"><p class="muted">Pick your app above and we'll show the exact taps.</p></div>
+</section>
+
+<section class="panel"><h2>Step 2 — Checklist: clean up what you find</h2>
+<ol>
+<li><strong>Revoke unknown or unwanted mandates</strong> in the app (you'll confirm with your UPI PIN inside the app — never on a website).</li>
+<li><strong>Then cancel at the merchant too.</strong> Revoking stops the bank debit, but the merchant contract may stay active and dues can pile up. Use our <a href="index.html">30 dual-layer cancellation guides</a>.</li>
+<li><strong>Check for non-UPI debits.</strong> Card e-mandates and bank NACH mandates do <strong>not</strong> show in the UPI AutoPay list — scan your statement below to catch those.</li>
+<li><strong>Set a reminder</strong> 3 days before any trial or annual renewal with the free <a href="index.html">.ics reminder generator</a>.</li>
+</ol>
+<p class="small muted">Menu names vary by app version. NPCI's MyUPI / <a href="https://upihelp.npci.org.in" target="_blank" rel="noopener noreferrer nofollow">UPI Help</a> can also show your mandates together and hand you back to your UPI app to pause or revoke.</p>
+</section>
+
+<section class="panel" id="scanner"><h2>🧾 Bank statement scanner — find recurring debits</h2>
+<p class="muted">Download a statement CSV from your bank app/website (3–12 months works best) and drop it here, or paste statement text. We detect repeated debits — same narration and amount, month after month — and match known subscriptions to their cancellation guides.</p>
+<p class="badge">🔒 Your file is read only inside this browser tab. It is never uploaded, stored or sent anywhere.</p>
+<div class="form" style="margin-top:14px">
+<input id="stmtFile" type="file" accept=".csv,.txt,text/csv,text/plain" aria-label="Upload bank statement CSV">
+<button id="scanBtn">Scan for subscriptions</button>
+<button id="sampleBtn" class="secondary">Try with sample data</button>
+</div>
+<p class="small muted" style="margin-top:12px">…or paste statement lines here instead:</p>
+<textarea id="stmtText" rows="6" style="width:100%" placeholder="Paste CSV rows or statement text here (date, narration, amount). It stays on your device." aria-label="Paste bank statement text"></textarea>
+<div id="scanOut" aria-live="polite" style="margin-top:14px"></div>
+<p class="small muted">Results are likely matches, not proof of a subscription — rent, EMIs, SIPs and utility bills also repeat. Always confirm before cancelling anything important. Password-protected PDFs can't be read here; use the CSV export from your bank instead.</p>
+</section>
+
+<section class="panel"><h2>Common questions</h2>
+<h3>Can RokPay cancel my AutoPay for me?</h3>
+<p class="muted">No — only you can, inside your UPI app with your UPI PIN, plus cancelling at the merchant. Anyone offering to cancel for you in exchange for your PIN or OTP is trying to cheat you.</p>
+<h3>I revoked the mandate. Am I done?</h3>
+<p class="muted">Not quite. Revoking stops the debit; the merchant contract may remain active. Cancel at the merchant as well — that's the dual-layer approach in every RokPay guide.</p>
+<h3>A debit keeps coming but isn't in my AutoPay list. Why?</h3>
+<p class="muted">It may be a card e-mandate or bank NACH mandate, which don't appear in UPI lists. Find it with the statement scanner above, cancel with the merchant, and ask your bank to stop that mandate.</p>
+</section>
+</main>
+<footer>Independent informational directory. All trademarks belong to their respective owners. We are not affiliated with NPCI, PhonePe, Google Pay, Paytm, BHIM or any listed merchant. Steps are general guidance — always confirm in your app. General information only, not financial advice. <a href="privacy.html">Privacy</a></footer>
+<script src="analytics.js"></script><script src="data/services.js"></script><script src="autopay.js"></script>
+</body></html>
