@@ -40,7 +40,7 @@ let active=null;
 function emailTemplate(s){return `Subject: Cancellation request — stop auto-renewal\n\nHi ${s.name} Support Team,\n\nPlease cancel my subscription and stop all future recurring billing / UPI AutoPay mandates with immediate effect. Please send written confirmation of cancellation.\n\nRegistered email/phone: [YOUR DETAILS]\n\nThank you.`}
 function openGuide(id){
  const s=SERVICES.find(x=>x.id===id); if(!s)return; active=s; if(window.rokpayTrack)rokpayTrack('guide_open',{service_id:s.id,category:s.category});
- $('modal').innerHTML=`<button class="secondary" onclick="document.getElementById('modal').close();if(window.rokpayTrack)rokpayTrack('modal_close')" style="float:right">✕</button>
+ $('modal').innerHTML=`<button class="secondary" id="modalClose" style="float:right">✕</button>
  <h2>${esc(s.name)}</h2><p class="muted small">${esc(s.category)} • Difficulty: ${esc(s.difficulty)} • Last verified: ${esc(s.last_verified)}</p>
  <h3>Step 1 — Cancel at the merchant</h3><ol>${s.steps_merchant.map(st=>`<li>${esc(st)}</li>`).join('')}</ol>
  <p class="small muted">Refund/access: ${esc(s.refund_policy)}</p>
@@ -55,6 +55,7 @@ function openGuide(id){
  <a class="btn secondary" data-track-guide="${esc(s.id)}" href="pages/cancel-${esc(s.id)}.html">Full guide page</a></div>
  ${s.support_email?`<p class="small">Official support email: <a href="mailto:${esc(s.support_email)}">${esc(s.support_email)}</a></p>`:'<p class="small muted">No official support email publicly listed — use the official help page above.</p>'}`;
  $('modal').showModal();
+ const mc=$('modalClose'); if(mc)mc.addEventListener('click',()=>{$('modal').close();if(window.rokpayTrack)rokpayTrack('modal_close')});
  document.querySelectorAll('[data-track-official]').forEach(a=>a.addEventListener('click',()=>{if(window.rokpayTrack)rokpayTrack('official_link_click',{service_id:a.dataset.trackOfficial})}));
  document.querySelectorAll('[data-track-guide]').forEach(a=>a.addEventListener('click',()=>{if(window.rokpayTrack)rokpayTrack('full_guide_click',{service_id:a.dataset.trackGuide})}));
  $('copyEmail').onclick=async()=>{await navigator.clipboard.writeText(emailTemplate(s));$('copyEmail').textContent='Copied ✓';if(window.rokpayTrack)rokpayTrack('email_copy')};
@@ -86,4 +87,44 @@ function renderSavings(){
 $('saveAdd').onclick=()=>{const n=$('saveName').value.trim(),a=parseFloat($('saveAmount').value);if(!n||!(a>0)){alert('Enter a service and monthly amount.');return}savings.push({name:n,amount:a});$('saveName').value='';$('saveAmount').value='';renderSavings();if(window.rokpayTrack)rokpayTrack('savings_calc')};
 $('waShare').addEventListener('click',()=>{if(window.rokpayTrack)rokpayTrack('whatsapp_share')});
 $('icsDays').addEventListener('change',()=>{$('icsCustomDays').style.display=$('icsDays').value==='custom'?'':'none'});
+// --- Service-name autocomplete (reminder + savings) ---
+let acTracked=false;
+function attachAutocomplete(inputId,listId){
+ const input=$(inputId),list=$(listId); if(!input||!list)return;
+ let items=[],activeIdx=-1;
+ function close(){list.hidden=true;list.innerHTML='';items=[];activeIdx=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant')}
+ function choose(name){input.value=name;input.focus();close();if(!acTracked){acTracked=true;if(window.rokpayTrack)rokpayTrack('autocomplete_used')}}
+ function renderList(){
+  const q=input.value.trim().toLowerCase();
+  if(!q){close();return}
+  const starts=SERVICES.filter(s=>s.name.toLowerCase().startsWith(q));
+  const contains=SERVICES.filter(s=>!s.name.toLowerCase().startsWith(q)&&s.name.toLowerCase().includes(q));
+  items=[...starts,...contains].slice(0,10); activeIdx=-1;
+  if(!items.length){list.innerHTML='<div class="ac-empty">No matching service — you can still type any name.</div>';list.hidden=false;input.setAttribute('aria-expanded','true');return}
+  list.innerHTML=items.map((s,i)=>`<button type="button" class="ac-item" role="option" id="${listId}-opt-${i}" data-i="${i}" aria-selected="false"><span>${esc(s.name)}</span><span class="ac-cat">${esc(s.category)}</span></button>`).join('');
+  list.hidden=false;input.setAttribute('aria-expanded','true');
+  list.querySelectorAll('.ac-item').forEach(el=>{
+   el.addEventListener('mousedown',e=>{e.preventDefault();choose(items[+el.dataset.i].name)});
+  });
+ }
+ function setActive(i){
+  const els=list.querySelectorAll('.ac-item'); if(!els.length)return;
+  activeIdx=(i+els.length)%els.length;
+  els.forEach((el,j)=>{el.classList.toggle('active',j===activeIdx);el.setAttribute('aria-selected',j===activeIdx?'true':'false')});
+  input.setAttribute('aria-activedescendant',els[activeIdx].id);
+ }
+ input.addEventListener('input',renderList);
+ input.addEventListener('focus',()=>{if(input.value.trim())renderList()});
+ input.addEventListener('blur',()=>setTimeout(close,150));
+ input.addEventListener('keydown',e=>{
+  if(list.hidden)return;
+  if(e.key==='ArrowDown'){e.preventDefault();setActive(activeIdx+1)}
+  else if(e.key==='ArrowUp'){e.preventDefault();setActive(activeIdx-1)}
+  else if(e.key==='Enter'&&activeIdx>=0&&items[activeIdx]){e.preventDefault();choose(items[activeIdx].name)}
+  else if(e.key==='Escape'){close()}
+ });
+}
+attachAutocomplete('icsName','icsSuggest');
+attachAutocomplete('saveName','saveSuggest');
+
 render();

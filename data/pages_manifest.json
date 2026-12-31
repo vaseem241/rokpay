@@ -538,5 +538,630 @@
     "id": "zoom",
     "name": "Zoom",
     "url": "https://vaseem241.github.io/rokpay/pages/cancel-zoom.html"
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-1password.html"
+  },
+  {
+    "id": "99acres",
+    "name": "99acres",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-99acres.html"
+  },
+  {
+    "id": "abp-live-premium",
+    "name": "ABP Live Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-abp-live-premium.html"
+  },
+  {
+    "id": "act-fibernet",
+    "name": "ACT Fibernet",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-act-fibernet.html"
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-airtable.html"
+  },
+  {
+    "id": "airtel-digital-tv",
+    "name": "Airtel Digital TV",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-airtel-digital-tv.html"
+  },
+  {
+    "id": "airtel-xstream-fiber",
+    "name": "Airtel Xstream Fiber",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-airtel-xstream-fiber.html"
+  },
+  {
+    "id": "aisle",
+    "name": "Aisle",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-aisle.html"
+  },
+  {
+    "id": "amar-ujala-premium",
+    "name": "Amar Ujala Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-amar-ujala-premium.html"
+  },
+  {
+    "id": "amazon-kindle-unlimited",
+    "name": "Amazon Kindle Unlimited",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-amazon-kindle-unlimited.html"
+  },
+  {
+    "id": "angel-one",
+    "name": "Angel One",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-angel-one.html"
+  },
+  {
+    "id": "anytime-fitness-india",
+    "name": "Anytime Fitness India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-anytime-fitness-india.html"
+  },
+  {
+    "id": "apollo-247-circle",
+    "name": "Apollo 24/7 Circle",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-apollo-247-circle.html"
+  },
+  {
+    "id": "backblaze",
+    "name": "Backblaze",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-backblaze.html"
+  },
+  {
+    "id": "bharatpe-for-business",
+    "name": "BharatPe for Business",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-bharatpe-for-business.html"
+  },
+  {
+    "id": "bitwarden-premium",
+    "name": "Bitwarden Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-bitwarden-premium.html"
+  },
+  {
+    "id": "blinkist",
+    "name": "Blinkist",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-blinkist.html"
+  },
+  {
+    "id": "box",
+    "name": "Box",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-box.html"
+  },
+  {
+    "id": "bsnl-bharat-fiber",
+    "name": "BSNL Bharat Fiber",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-bsnl-bharat-fiber.html"
+  },
+  {
+    "id": "bumble-premium",
+    "name": "Bumble Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-bumble-premium.html"
+  },
+  {
+    "id": "business-standard-premium",
+    "name": "Business Standard Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-business-standard-premium.html"
+  },
+  {
+    "id": "caravan-magazine",
+    "name": "Caravan Magazine",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-caravan-magazine.html"
+  },
+  {
+    "id": "career-power",
+    "name": "Career Power",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-career-power.html"
+  },
+  {
+    "id": "chaupal",
+    "name": "Chaupal",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-chaupal.html"
+  },
+  {
+    "id": "claude-pro",
+    "name": "Claude Pro",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-claude-pro.html"
+  },
+  {
+    "id": "cleartax",
+    "name": "ClearTax (Clear)",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-cleartax.html"
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-clickup.html"
+  },
+  {
+    "id": "cyberghost",
+    "name": "CyberGhost",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-cyberghost.html"
+  },
+  {
+    "id": "dailyhunt-premium",
+    "name": "Dailyhunt Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-dailyhunt-premium.html"
+  },
+  {
+    "id": "dainik-bhaskar-db-prime",
+    "name": "Dainik Bhaskar DB Prime",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-dainik-bhaskar-db-prime.html"
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-dashlane.html"
+  },
+  {
+    "id": "deccan-herald-premium",
+    "name": "Deccan Herald Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-deccan-herald-premium.html"
+  },
+  {
+    "id": "dhan",
+    "name": "Dhan",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-dhan.html"
+  },
+  {
+    "id": "doubtnut",
+    "name": "Doubtnut",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-doubtnut.html"
+  },
+  {
+    "id": "elearnmarkets",
+    "name": "Elearnmarkets",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-elearnmarkets.html"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-elevenlabs.html"
+  },
+  {
+    "id": "entri",
+    "name": "Entri",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-entri.html"
+  },
+  {
+    "id": "epic-on",
+    "name": "EPIC ON",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-epic-on.html"
+  },
+  {
+    "id": "et-money-genius",
+    "name": "ET Money Genius",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-et-money-genius.html"
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-evernote.html"
+  },
+  {
+    "id": "excitel-broadband",
+    "name": "Excitel Broadband",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-excitel-broadband.html"
+  },
+  {
+    "id": "extramarks",
+    "name": "Extramarks",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-extramarks.html"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-figma.html"
+  },
+  {
+    "id": "fitpass",
+    "name": "FITPASS",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-fitpass.html"
+  },
+  {
+    "id": "fortnite-crew",
+    "name": "Fortnite Crew",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-fortnite-crew.html"
+  },
+  {
+    "id": "frontline-subscription",
+    "name": "Frontline Subscription",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-frontline-subscription.html"
+  },
+  {
+    "id": "geforce-now",
+    "name": "GeForce NOW",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-geforce-now.html"
+  },
+  {
+    "id": "google-ai-pro-gemini-advanced",
+    "name": "Gemini Advanced (Google AI Pro)",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-google-ai-pro-gemini-advanced.html"
+  },
+  {
+    "id": "golds-gym-india",
+    "name": "Gold's Gym India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-golds-gym-india.html"
+  },
+  {
+    "id": "gtpl",
+    "name": "GTPL",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-gtpl.html"
+  },
+  {
+    "id": "hathway-broadband",
+    "name": "Hathway Broadband",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-hathway-broadband.html"
+  },
+  {
+    "id": "headway",
+    "name": "Headway",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-headway.html"
+  },
+  {
+    "id": "healthkart-premium",
+    "name": "HealthKart Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-healthkart-premium.html"
+  },
+  {
+    "id": "hindustan-times-ht-premium",
+    "name": "Hindustan Times HT Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-hindustan-times-ht-premium.html"
+  },
+  {
+    "id": "hinge-plus",
+    "name": "Hinge+",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-hinge-plus.html"
+  },
+  {
+    "id": "housing-premium",
+    "name": "Housing.com Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-housing-premium.html"
+  },
+  {
+    "id": "india-today-magazine-subscription",
+    "name": "India Today Magazine Subscription",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-india-today-magazine-subscription.html"
+  },
+  {
+    "id": "indian-express-digital",
+    "name": "Indian Express Digital",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-indian-express-digital.html"
+  },
+  {
+    "id": "indmoney",
+    "name": "INDmoney",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-indmoney.html"
+  },
+  {
+    "id": "ixigo-assured",
+    "name": "ixigo Assured",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-ixigo-assured.html"
+  },
+  {
+    "id": "jagran-plus",
+    "name": "Jagran Plus",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-jagran-plus.html"
+  },
+  {
+    "id": "jioairfiber",
+    "name": "JioAirFiber",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-jioairfiber.html"
+  },
+  {
+    "id": "jupiter-money",
+    "name": "Jupiter Money",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-jupiter-money.html"
+  },
+  {
+    "id": "khatabook",
+    "name": "Khatabook",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-khatabook.html"
+  },
+  {
+    "id": "kuku-fm",
+    "name": "Kuku FM",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-kuku-fm.html"
+  },
+  {
+    "id": "kuvera",
+    "name": "Kuvera",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-kuvera.html"
+  },
+  {
+    "id": "lastpass",
+    "name": "LastPass",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-lastpass.html"
+  },
+  {
+    "id": "learnapp",
+    "name": "LearnApp",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-learnapp.html"
+  },
+  {
+    "id": "leonardo-ai",
+    "name": "Leonardo AI",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-leonardo-ai.html"
+  },
+  {
+    "id": "magicbricks-prime",
+    "name": "Magicbricks Prime (MB Prime)",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-magicbricks-prime.html"
+  },
+  {
+    "id": "mahendras",
+    "name": "Mahendras",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-mahendras.html"
+  },
+  {
+    "id": "manoramamax",
+    "name": "ManoramaMAX",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-manoramamax.html"
+  },
+  {
+    "id": "mega-pro",
+    "name": "MEGA Pro",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-mega-pro.html"
+  },
+  {
+    "id": "microsoft-copilot-pro",
+    "name": "Microsoft Copilot Pro",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-microsoft-copilot-pro.html"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-midjourney.html"
+  },
+  {
+    "id": "minecraft-realms",
+    "name": "Minecraft Realms",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-minecraft-realms.html"
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-miro.html"
+  },
+  {
+    "id": "monday-com",
+    "name": "Monday.com",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-monday-com.html"
+  },
+  {
+    "id": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-mullvad-vpn.html"
+  },
+  {
+    "id": "ndtv-profit",
+    "name": "NDTV Profit",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-ndtv-profit.html"
+  },
+  {
+    "id": "newslaundry-subscription",
+    "name": "Newslaundry Subscription",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-newslaundry-subscription.html"
+  },
+  {
+    "id": "nobroker-plans",
+    "name": "NoBroker Plans",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-nobroker-plans.html"
+  },
+  {
+    "id": "obsidian-sync",
+    "name": "Obsidian Sync",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-obsidian-sync.html"
+  },
+  {
+    "id": "olx-premium",
+    "name": "OLX Premium / Packages",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-olx-premium.html"
+  },
+  {
+    "id": "onecard",
+    "name": "OneCard",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-onecard.html"
+  },
+  {
+    "id": "outlook-subscription",
+    "name": "Outlook Subscription",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-outlook-subscription.html"
+  },
+  {
+    "id": "oyo-wizard",
+    "name": "OYO Wizard",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-oyo-wizard.html"
+  },
+  {
+    "id": "paytm-first",
+    "name": "Paytm First",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-paytm-first.html"
+  },
+  {
+    "id": "pcloud",
+    "name": "pCloud",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-pcloud.html"
+  },
+  {
+    "id": "pharmeasy-plus",
+    "name": "PharmEasy Plus",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-pharmeasy-plus.html"
+  },
+  {
+    "id": "pocket-fm",
+    "name": "Pocket FM",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-pocket-fm.html"
+  },
+  {
+    "id": "practo-plus",
+    "name": "Practo Plus",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-practo-plus.html"
+  },
+  {
+    "id": "private-internet-access",
+    "name": "Private Internet Access",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-private-internet-access.html"
+  },
+  {
+    "id": "quackquack",
+    "name": "QuackQuack",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-quackquack.html"
+  },
+  {
+    "id": "roblox-premium",
+    "name": "Roblox Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-roblox-premium.html"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-runway.html"
+  },
+  {
+    "id": "scripbox",
+    "name": "Scripbox",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-scripbox.html"
+  },
+  {
+    "id": "scroll-membership",
+    "name": "Scroll Membership",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-scroll-membership.html"
+  },
+  {
+    "id": "slice",
+    "name": "Slice",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-slice.html"
+  },
+  {
+    "id": "snap-fitness-india",
+    "name": "Snap Fitness India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-snap-fitness-india.html"
+  },
+  {
+    "id": "stage",
+    "name": "STAGE",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-stage.html"
+  },
+  {
+    "id": "stockedge",
+    "name": "StockEdge",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-stockedge.html"
+  },
+  {
+    "id": "storytel-india",
+    "name": "Storytel India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-storytel-india.html"
+  },
+  {
+    "id": "study-iq",
+    "name": "Study IQ",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-study-iq.html"
+  },
+  {
+    "id": "sun-direct",
+    "name": "Sun Direct",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-sun-direct.html"
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-surfshark.html"
+  },
+  {
+    "id": "tally-prime",
+    "name": "TallyPrime",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-tally-prime.html"
+  },
+  {
+    "id": "tata-1mg-care-plan",
+    "name": "Tata 1mg Care Plan",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-tata-1mg-care-plan.html"
+  },
+  {
+    "id": "the-news-minute-membership",
+    "name": "The News Minute Membership",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-the-news-minute-membership.html"
+  },
+  {
+    "id": "the-quint-membership",
+    "name": "The Quint Membership",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-the-quint-membership.html"
+  },
+  {
+    "id": "the-wire-membership",
+    "name": "The Wire Membership",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-the-wire-membership.html"
+  },
+  {
+    "id": "times-of-india-toi-plus",
+    "name": "Times of India TOI+",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-times-of-india-toi-plus.html"
+  },
+  {
+    "id": "tinder-plus-india",
+    "name": "Tinder Plus India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-tinder-plus-india.html"
+  },
+  {
+    "id": "toppr",
+    "name": "Toppr",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-toppr.html"
+  },
+  {
+    "id": "trello-premium",
+    "name": "Trello Premium",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-trello-premium.html"
+  },
+  {
+    "id": "trulymadly",
+    "name": "TrulyMadly",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-trulymadly.html"
+  },
+  {
+    "id": "uber-one-india",
+    "name": "Uber One India",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-uber-one-india.html"
+  },
+  {
+    "id": "upstox",
+    "name": "Upstox",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-upstox.html"
+  },
+  {
+    "id": "urban-company-uc-plus",
+    "name": "Urban Company UC Plus",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-urban-company-uc-plus.html"
+  },
+  {
+    "id": "videocon-d2h",
+    "name": "Videocon d2h",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-videocon-d2h.html"
+  },
+  {
+    "id": "vision-ias",
+    "name": "Vision IAS",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-vision-ias.html"
+  },
+  {
+    "id": "vyapar",
+    "name": "Vyapar",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-vyapar.html"
+  },
+  {
+    "id": "watcho",
+    "name": "Watcho",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-watcho.html"
+  },
+  {
+    "id": "you-broadband",
+    "name": "You Broadband",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-you-broadband.html"
+  },
+  {
+    "id": "zoho-books",
+    "name": "Zoho Books",
+    "url": "https://vaseem241.github.io/rokpay/pages/cancel-zoho-books.html"
   }
 ]

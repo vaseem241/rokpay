@@ -1728,5 +1728,2005 @@ const SERVICES = [
       "Click Cancel plan and confirm"
     ],
     "support_email": null
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://support.1password.com/refund-policy/",
+    "support_email": "support@1password.com",
+    "refund_policy": "Cancel anytime per official refund policy page; check that page for refund eligibility.",
+    "steps_merchant": [
+      "Sign in to your 1Password account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "99acres",
+    "name": "99acres",
+    "category": "Shopping",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.99acres.com/info/terms-and-conditions",
+    "support_email": null,
+    "refund_policy": "Terms: payment once subscribed is not refundable and refund, if any, is at Info Edge discretion.",
+    "steps_merchant": [
+      "Open the official 99acres app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "abp-live-premium",
+    "name": "ABP Live Premium",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://news.abplive.com/abplive-premium/subscription-terms-and-conditions",
+    "support_email": "subscriptions@abpnetwork.com",
+    "refund_policy": "Official terms: refunds only for unresolved technical issues or as required by law; access continues to end of billing period after cancel.",
+    "steps_merchant": [
+      "Sign in to the official ABP Live Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "act-fibernet",
+    "name": "ACT Fibernet",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.actcorp.in/node/279",
+    "support_email": "helpdesk@actcorp.in",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official ACT Fibernet app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://support.airtable.com/docs/changing-your-airtable-plan",
+    "support_email": null,
+    "refund_policy": "Downgrade to Free takes effect at end of billing cycle; check official billing terms for refunds.",
+    "steps_merchant": [
+      "Sign in to your Airtable account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "airtel-digital-tv",
+    "name": "Airtel Digital TV",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.airtel.in/dth-faqs/",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Airtel Digital TV app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "airtel-xstream-fiber",
+    "name": "Airtel Xstream Fiber",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.airtel.in/terms-conditions/airtel-xstream-fiber",
+    "support_email": null,
+    "refund_policy": "Official terms snippet: advance rental plan payment is not refunded if cancelled before agreed tenure maturity.",
+    "steps_merchant": [
+      "Sign in to the official Airtel Xstream Fiber app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "aisle",
+    "name": "Aisle",
+    "category": "Matrimony",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.aisle.co/termsofuse.html",
+    "support_email": "team@aisle.co",
+    "refund_policy": "Cancel in Apple/Google IAP account at least 24 hours before renewal; deleting app/account does not cancel. Payments generally non-refundable with limited exceptions in terms.",
+    "steps_merchant": [
+      "Check who bills you for Aisle: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "amar-ujala-premium",
+    "name": "Amar Ujala Premium",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Amar Ujala Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "amazon-kindle-unlimited",
+    "name": "Amazon Kindle Unlimited",
+    "category": "EdTech",
+    "difficulty": "Easy",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Amazon Kindle Unlimited app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "angel-one",
+    "name": "Angel One",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.angelone.in/support/hindi/your-account/account-closure",
+    "support_email": "support@angelone.in",
+    "refund_policy": "Account closure permanent, processed in about 3 working days if no holdings/positions/SIPs/dues; cannot reopen within 90 days per support page.",
+    "steps_merchant": [
+      "Download statements/reports from Angel One and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "anytime-fitness-india",
+    "name": "Anytime Fitness India",
+    "category": "Fitness",
+    "difficulty": "Hard",
+    "cancel_url": "https://sit.anytimefitness.com/en-in/membership-terms",
+    "support_email": "memberexperience@anytimefitness.in",
+    "refund_policy": "Membership fee non-refundable; exceptions include club closure/move over 5 km with pro-rata refund, and medical/relocation rules for recurring plans. Home club handles billing.",
+    "steps_merchant": [
+      "Read your signed Anytime Fitness India home-club agreement for notice period, freeze/transfer and refund clauses.",
+      "Give written cancellation/non-renewal notice to your home club and keep stamped copy/email proof.",
+      "Ask in writing about final dues, auto-debit stop date and any refund eligibility.",
+      "Check bank/card/UPI mandates separately and monitor next statement; do not pay anyone outside official club channels to cancel."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "apollo-247-circle",
+    "name": "Apollo 24/7 Circle",
+    "category": "Fitness",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.apollo247.com/refund-policy",
+    "support_email": "helpdesk@apollo247.com",
+    "refund_policy": "Circle terms found via partner page say programme cannot be cancelled/refunded except discretionary special cases; eligible service refunds per Apollo refund policy. Confirm in app.",
+    "steps_merchant": [
+      "Open the official Apollo 24/7 Circle app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "backblaze",
+    "name": "Backblaze",
+    "category": "Cloud",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.backblaze.com/hc/en-us/articles/217665118-Refunds",
+    "support_email": null,
+    "refund_policy": "No refunds on monthly plans; 1/2-year plans full refund up to 30 days after subscribing.",
+    "steps_merchant": [
+      "Sign in to your Backblaze account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "bharatpe-for-business",
+    "name": "BharatPe for Business",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://bharatpe-website-nextjs.bharatpe.co/support-steps-to-close-your-account",
+    "support_email": "hello@bharatpe.com",
+    "refund_policy": "Merchant account/device closure: transfer balance, cancel QR/speaker/swipe orders, return hardware, clear loans/dues before deletion request.",
+    "steps_merchant": [
+      "Download statements/reports from BharatPe for Business and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "bitwarden-premium",
+    "name": "Bitwarden Premium",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://bitwarden.com/help/cancel-a-subscription/",
+    "support_email": null,
+    "refund_policy": "Cancelling within 30 days of creating premium/families subscription may be eligible for automatic refund.",
+    "steps_merchant": [
+      "Sign in to your Bitwarden Premium account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "blinkist",
+    "name": "Blinkist",
+    "category": "EdTech",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.blinkist.com/content/cancellation",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Blinkist app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "box",
+    "name": "Box",
+    "category": "Cloud",
+    "difficulty": "Medium",
+    "cancel_url": "https://support.box.com/hc/en-us/articles/360043694874-How-To-Cancel-Your-Box-Account-Subscription",
+    "support_email": "cancel@box.com",
+    "refund_policy": "Account cancels at end of service term; annual-term commitments may restrict downgrade/cancel - check terms.",
+    "steps_merchant": [
+      "Sign in to your Box account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "bsnl-bharat-fiber",
+    "name": "BSNL Bharat Fiber",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://selfcare.bsnl.co.in/tungsten/UI/facelets/contactUsBeforeLogin.xhtml",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official BSNL Bharat Fiber app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "bumble-premium",
+    "name": "Bumble Premium",
+    "category": "Matrimony",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.bumble.com/hc/en-us/articles/28534541366045-Canceling-subscriptions",
+    "support_email": null,
+    "refund_policy": "Cancel where billed at least 24 hours before renewal; keep perks till period end. Refund eligibility depends on platform/terms, request separately.",
+    "steps_merchant": [
+      "Check who bills you for Bumble Premium: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "business-standard-premium",
+    "name": "Business Standard Premium",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.business-standard.com/terms-conditions",
+    "support_email": "assist@bsmail.in",
+    "refund_policy": "Official terms: no refund if you change your mind after access provided; cancellation takes effect at end of current period.",
+    "steps_merchant": [
+      "Sign in to the official Business Standard Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "caravan-magazine",
+    "name": "Caravan Magazine",
+    "category": "News",
+    "difficulty": "Easy",
+    "cancel_url": "https://caravanmagazine.in/profile/recurring",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Caravan Magazine app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "career-power",
+    "name": "Career Power",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.careerpower.in/rrb-ntpc-online-coaching.html",
+    "support_email": "info@careerpower.in",
+    "refund_policy": "Official page FAQ: no refund once order confirmed, no order cancellation provision (discretionary exceptions).",
+    "steps_merchant": [
+      "Check your Career Power course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "chaupal",
+    "name": "Chaupal",
+    "category": "OTT",
+    "difficulty": "Medium",
+    "cancel_url": "https://about.chaupal.tv/terms-india/",
+    "support_email": null,
+    "refund_policy": "Official India terms: payments are non-refundable and no refunds/credits for partial periods, to the extent permitted by law.",
+    "steps_merchant": [
+      "Sign in to the official Chaupal app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "claude-pro",
+    "name": "Claude Pro",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+    "support_email": null,
+    "refund_policy": "Cancelling stops renewal; paid access generally runs to end of billing period. Refund eligibility depends on platform/region - check official refund article.",
+    "steps_merchant": [
+      "Sign in to your Claude Pro account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cleartax",
+    "name": "ClearTax (Clear)",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://cleartax.in/meta/terms/index.html",
+    "support_email": "support@cleartax.in",
+    "refund_policy": "Self e-filing credit refund only before e-filing attempt; assisted/software refunds depend on service stage and agreement. Email payments/support as directed in terms.",
+    "steps_merchant": [
+      "Export/download your data and invoices from ClearTax (Clear) before cancelling.",
+      "Open official account/subscription/billing settings and cancel or downgrade to free, choosing end-of-cycle if offered.",
+      "Save confirmation email/screenshot showing end date and next charge status.",
+      "Check card/UPI mandates separately and monitor next statement for unexpected renewal."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.clickup.com/hc/en-us/articles/13673035695127-Downgrade-your-plan",
+    "support_email": null,
+    "refund_policy": "First paid plan includes 30-day satisfaction guarantee per official pricing article; later charges check support.",
+    "steps_merchant": [
+      "Sign in to your ClickUp account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cyberghost",
+    "name": "CyberGhost",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.cyberghostvpn.com/hc/en-us/articles/360017373799-How-Can-I-Cancel-My-Subscription",
+    "support_email": "support@cyberghost.ro",
+    "refund_policy": "Money-back guarantee: 14 days on 1-month, 45 days on 6+ month plans (app-store purchases excluded).",
+    "steps_merchant": [
+      "Sign in to your CyberGhost account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "dailyhunt-premium",
+    "name": "Dailyhunt Premium",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://m.dailyhunt.in/privacy?mode=wap",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Dailyhunt Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "dainik-bhaskar-db-prime",
+    "name": "Dainik Bhaskar DB Prime",
+    "category": "News",
+    "difficulty": "Hard",
+    "cancel_url": "https://epaper.bhaskar.com/refund-policy",
+    "support_email": null,
+    "refund_policy": "Official ePaper refund policy: no credit/refunds/prorated billing for cancelled subscriptions; double card charge may be refunded within 14 working days.",
+    "steps_merchant": [
+      "Sign in to the official Dainik Bhaskar DB Prime app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.dashlane.com/hc/en-us/articles/12247552144786-Cancel-my-Dashlane-subscription-and-stop-autorenewal",
+    "support_email": null,
+    "refund_policy": "Full refund may be requested when cancelling within 30 days of buying personal plan.",
+    "steps_merchant": [
+      "Sign in to your Dashlane account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "deccan-herald-premium",
+    "name": "Deccan Herald Premium",
+    "category": "News",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.deccanherald.com/subscribe",
+    "support_email": "support@deccanherald.com",
+    "refund_policy": "Official FAQ: monthly plans no refunds; yearly/2-year plans refund within 7 days of purchase via support.",
+    "steps_merchant": [
+      "Sign in to the official Deccan Herald Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "dhan",
+    "name": "Dhan",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://dhan.freshdesk.com/support/solutions/articles/82000832217-how-can-i-close-my-dhan-account-",
+    "support_email": null,
+    "refund_policy": "Account closure via exit portal after clearing holdings/balance/positions; team responds in 1-2 working days per support article.",
+    "steps_merchant": [
+      "Download statements/reports from Dhan and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "doubtnut",
+    "name": "Doubtnut",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check official terms before publishing.",
+    "steps_merchant": [
+      "Check your Doubtnut course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "elearnmarkets",
+    "name": "Elearnmarkets",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.elearnmarkets.com/terms-of-use",
+    "support_email": "support@elearnmarkets.com",
+    "refund_policy": "Courses generally non-refundable; special-circumstance refund claim within 7 working days.",
+    "steps_merchant": [
+      "Check your Elearnmarkets course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check official terms before publishing.",
+    "steps_merchant": [
+      "Sign in to your ElevenLabs account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "entri",
+    "name": "Entri",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": "https://entri.app/learner-agreement/",
+    "support_email": null,
+    "refund_policy": "Strict no-refund policy with rare case-by-case exceptions; course cancellation window/fees in learner agreement annexure.",
+    "steps_merchant": [
+      "Check your Entri course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "epic-on",
+    "name": "EPIC ON",
+    "category": "OTT",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.epicon.in/feedback",
+    "support_email": "epicon@epiccompany.com",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official EPIC ON app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "et-money-genius",
+    "name": "ET Money Genius",
+    "category": "Finance",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": "help@etmoneycare.com",
+    "refund_policy": "No official Genius cancel/refund page verified in search; cancel in app before renewal, screenshot confirmation, and email support if option is not visible.",
+    "steps_merchant": [
+      "Open the official ET Money Genius app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.evernote.com/hc/en-us/articles/115005949208-How-to-cancel-your-Evernote-subscription",
+    "support_email": null,
+    "refund_policy": "Subscription remains active until end of billing cycle, then reverts to Free; check refund policy.",
+    "steps_merchant": [
+      "Sign in to your Evernote account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "excitel-broadband",
+    "name": "Excitel Broadband",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.excitel.com/excitel-tnc/",
+    "support_email": null,
+    "refund_policy": "Official terms: prepaid plan charges are not refundable; interest-free security deposit refunded online within 45 working days after ONU return/acceptance.",
+    "steps_merchant": [
+      "Sign in to the official Excitel Broadband app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "extramarks",
+    "name": "Extramarks",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.extramarks.com/terms-of-use",
+    "support_email": "customersupport@extramarks.com",
+    "refund_policy": "Official terms: generally no refund/cancellation after transaction; 1yr+ packages have 7-day free-look in stated conditions; cancelled package amount not refunded.",
+    "steps_merchant": [
+      "Check your Extramarks course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.figma.com/hc/en-us/articles/360039482174-Delete-a-team",
+    "support_email": null,
+    "refund_policy": "No refund of annual fee portion on cancel except limited cases in renewal/cancellation terms.",
+    "steps_merchant": [
+      "Sign in to your Figma account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "fitpass",
+    "name": "FITPASS",
+    "category": "Fitness",
+    "difficulty": "Medium",
+    "cancel_url": "https://fitpass.co.in/subscription-terms-and-conditions",
+    "support_email": "care@fitpass.co.in",
+    "refund_policy": "Non-refundable, no refund for unused time; cancel at least 72 hours before renewal to avoid next charge; benefits till end of cycle.",
+    "steps_merchant": [
+      "Open the official FITPASS app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "fortnite-crew",
+    "name": "Fortnite Crew",
+    "category": "Gaming",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check Epic/platform terms before publishing.",
+    "steps_merchant": [
+      "Sign in to your Fortnite Crew account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "frontline-subscription",
+    "name": "Frontline Subscription",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://frontline.thehindu.com/faq/",
+    "support_email": "customersupport@thehindu.co.in",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Frontline Subscription app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "geforce-now",
+    "name": "GeForce NOW",
+    "category": "Gaming",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.nvidia.com/en-gb/geforce-now/membership-terms",
+    "support_email": null,
+    "refund_policy": "Payments non-refundable, no refunds/credits for partially used periods per membership terms.",
+    "steps_merchant": [
+      "Sign in to your GeForce NOW account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "google-ai-pro-gemini-advanced",
+    "name": "Gemini Advanced (Google AI Pro)",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.google.com/googleone/answer/16476748",
+    "support_email": null,
+    "refund_policy": "Cancel via Google One settings; check official terms for refund eligibility.",
+    "steps_merchant": [
+      "Sign in to your Gemini Advanced (Google AI Pro) account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "golds-gym-india",
+    "name": "Gold's Gym India",
+    "category": "Fitness",
+    "difficulty": "Hard",
+    "cancel_url": "https://goldsgym.in/terms-and-conditions/",
+    "support_email": null,
+    "refund_policy": "Terms state gym membership payments availing an offer will not be refunded/transferred; club agreement controls. Get home-club terms in writing.",
+    "steps_merchant": [
+      "Read your signed Gold's Gym India home-club agreement for notice period, freeze/transfer and refund clauses.",
+      "Give written cancellation/non-renewal notice to your home club and keep stamped copy/email proof.",
+      "Ask in writing about final dues, auto-debit stop date and any refund eligibility.",
+      "Check bank/card/UPI mandates separately and monitor next statement; do not pay anyone outside official club channels to cancel."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "gtpl",
+    "name": "GTPL",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://webapi.gtpl.net/WebSiteImages/InvestorRelation/Policies__Documents/MOP%2008-04-2026.pdf",
+    "support_email": null,
+    "refund_policy": "Official Manual of Practice: on subscriber request (at least 15 days prior) GTPL/LCO disconnects and refunds deposits due subject to terms.",
+    "steps_merchant": [
+      "Sign in to the official GTPL app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "hathway-broadband",
+    "name": "Hathway Broadband",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.hathway.com/Home/TermsAndConditions",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Hathway Broadband app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "headway",
+    "name": "Headway",
+    "category": "EdTech",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": "support@get-headway.com",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Headway app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "healthkart-premium",
+    "name": "HealthKart Premium",
+    "category": "Fitness",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": "care@healthkart.com",
+    "refund_policy": "No official subscription cancel/refund page verified in search; ask support in writing before renewal and check app account section.",
+    "steps_merchant": [
+      "Open the official HealthKart Premium app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "hindustan-times-ht-premium",
+    "name": "Hindustan Times HT Premium",
+    "category": "News",
+    "difficulty": "Hard",
+    "cancel_url": "https://accounts.hindustantimes.com/ht/userplan?funnel_entry=my_account&type=plain&ref=ht&cta=my_account",
+    "support_email": "support@hindustantimes.com",
+    "refund_policy": "Official subscription FAQ: purchases are final; cancellations and refunds are not available for these subscriptions (auto-renew consent may still need turning off).",
+    "steps_merchant": [
+      "Sign in to the official Hindustan Times HT Premium app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "hinge-plus",
+    "name": "Hinge+",
+    "category": "Matrimony",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.hinge.co/hc/en-us/articles/13198710538515-How-can-I-request-a-refund",
+    "support_email": null,
+    "refund_policy": "Most purchases non-refundable; subscription refund help mainly for purchases in last 14 days via Apple/Google/Hinge depending on biller. Cancel at least 24 hours before renewal.",
+    "steps_merchant": [
+      "Check who bills you for Hinge+: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "housing-premium",
+    "name": "Housing.com Premium",
+    "category": "Shopping",
+    "difficulty": "Hard",
+    "cancel_url": "https://contents.housing.com/2/65/301296/746/7c286f42-4d73-40d8.pdf",
+    "support_email": null,
+    "refund_policy": "Premium terms: once started cannot be cancelled/paused/transferred; no auto-renewal; Moneyback refund only under stated conditions and claim window.",
+    "steps_merchant": [
+      "Open the official Housing.com Premium app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "india-today-magazine-subscription",
+    "name": "India Today Magazine Subscription",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://subscriptions.intoday.in/can-ref-policy",
+    "support_email": "wecare@intoday.com",
+    "refund_policy": "Official policy: cancel anytime unless offer states otherwise; pro-rata refund of un-serviced copies, not after free gift dispatched; refund 4-6 weeks after bank details.",
+    "steps_merchant": [
+      "Sign in to the official India Today Magazine Subscription app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "indian-express-digital",
+    "name": "Indian Express Digital",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://indianexpress.com/subscribe/",
+    "support_email": "subscriptions@indianexpress.com",
+    "refund_policy": "Official subscribe FAQ: no-refund policy stated.",
+    "steps_merchant": [
+      "Sign in to the official Indian Express Digital app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "indmoney",
+    "name": "INDmoney",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.indmoney.com/page/refund-cancellation-policy",
+    "support_email": "support@indmoney.com",
+    "refund_policy": "Refund/cancellation policy covers transactions; successful payments generally cannot be cancelled except insurance free-look. Membership fee refund not clearly stated, confirm in app/support.",
+    "steps_merchant": [
+      "Download statements/reports from INDmoney and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ixigo-assured",
+    "name": "ixigo Assured",
+    "category": "Travel",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.ixigo.com/ixigo-assured-trains-policy",
+    "support_email": null,
+    "refund_policy": "Paid add-on, not a standalone subscription: train fare refund rules apply on eligible cancellation; ixigo/IRCTC/payment/free-cancellation charges are non-refundable per official policy.",
+    "steps_merchant": [
+      "Open the official ixigo Assured app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "jagran-plus",
+    "name": "Jagran Plus",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.jagranjosh.com/subscription-policy",
+    "support_email": "support.jagran@jagrannewmedia.com",
+    "refund_policy": "Official Jagran subscription policy: no refunds except genuine pricing error; double charge refund in 14 working days; cancel before renewal.",
+    "steps_merchant": [
+      "Sign in to the official Jagran Plus app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "jioairfiber",
+    "name": "JioAirFiber",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://myjiostatic.cdn.jio.com/jio/regulatory/rjil-telecom-charter-2025.pdf",
+    "support_email": "care@jio.com",
+    "refund_policy": "Official Jio charter: services disconnected within seven days of request subject to equipment return; amount due after dues adjustment refunded within 60 days.",
+    "steps_merchant": [
+      "Sign in to the official JioAirFiber app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "jupiter-money",
+    "name": "Jupiter Money",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://jupiter.money/how-to-close-my-account/",
+    "support_email": null,
+    "refund_policy": "Close products via in-app chat first, then data deletion; partner-bank account/card dues and balances must be settled/transferred.",
+    "steps_merchant": [
+      "Download statements/reports from Jupiter Money and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "khatabook",
+    "name": "Khatabook",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://khatabook.com/contact/",
+    "support_email": "feedback@khatabook.com",
+    "refund_policy": "Core ledger is free; paid extras/coins are prepaid in app. No public subscription refund page verified, ask support in writing and check Play/App Store subscriptions if billed there.",
+    "steps_merchant": [
+      "Open the official Khatabook app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "kuku-fm",
+    "name": "Kuku FM",
+    "category": "Music",
+    "difficulty": "Medium",
+    "cancel_url": "https://kukufm.com:443/support",
+    "support_email": "support@kukufm.com",
+    "refund_policy": "Official support page: no-refund policy; cancelling only prevents future renewals, no refund for current subscription.",
+    "steps_merchant": [
+      "Sign in to the official Kuku FM app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "kuvera",
+    "name": "Kuvera",
+    "category": "Finance",
+    "difficulty": "Medium",
+    "cancel_url": "https://kuvera.in/privacy-mar-2026",
+    "support_email": "help@kuvera.in",
+    "refund_policy": "Account closure by writing to help email; closing login does not sell investments. Cancel SIPs/mandates separately and download statements.",
+    "steps_merchant": [
+      "Download statements/reports from Kuvera and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "lastpass",
+    "name": "LastPass",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.lastpass.com/s/document-item?language=en_US&_LANG=nl_NL&bundleId=lastpass&topicId=LastPass%2Fcancel-premium-plan.html&sfdcIFrameOrigin=null",
+    "support_email": null,
+    "refund_policy": "Prepaid plan generally no credit/refund on cancel (Families exception); access until expiry.",
+    "steps_merchant": [
+      "Sign in to your LastPass account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "learnapp",
+    "name": "LearnApp",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": null,
+    "support_email": "help@learnapp.com",
+    "refund_policy": "Not verified from official cancel/refund page - check official terms before publishing.",
+    "steps_merchant": [
+      "Check your LearnApp course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "leonardo-ai",
+    "name": "Leonardo AI",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://leonardo.ai/terms-of-service",
+    "support_email": "contact@leonardo.ai",
+    "refund_policy": "Terms say cancellation takes effect at end of current subscription period; tokens/subscription generally non-refundable per pricing/refund pages - check terms.",
+    "steps_merchant": [
+      "Sign in to your Leonardo AI account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "magicbricks-prime",
+    "name": "Magicbricks Prime (MB Prime)",
+    "category": "Shopping",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.magicbricks.com/mbutility/terms.html",
+    "support_email": null,
+    "refund_policy": "Terms: 50% treated as activation/admin charges, remaining 50% may be refundable pro-rata depending on usage; some clauses say subscribed payments non-refundable/discretionary. Get written confirmation.",
+    "steps_merchant": [
+      "Open the official Magicbricks Prime (MB Prime) app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "mahendras",
+    "name": "Mahendras",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.mahendras.org/terms-of-use",
+    "support_email": "support@mahendras.org",
+    "refund_policy": "Fees generally non-refundable, no refund after course activation/partial usage; duplicate payments refunded after verification.",
+    "steps_merchant": [
+      "Check your Mahendras course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "manoramamax",
+    "name": "ManoramaMAX",
+    "category": "OTT",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.manoramamax.com/faq.html",
+    "support_email": "feedback_manoramamax@mmtv.in",
+    "refund_policy": "Cancel auto-renewal at least 72 hours before plan ends per official FAQ; cancelling inside 72 hours may charge one more cycle.",
+    "steps_merchant": [
+      "Sign in to the official ManoramaMAX app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "mega-pro",
+    "name": "MEGA Pro",
+    "category": "Cloud",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.mega.io/plans-storage/payments-billing/cancel-subscription",
+    "support_email": null,
+    "refund_policy": "Generally payments not refundable, with limited error/mistake exceptions and short windows.",
+    "steps_merchant": [
+      "Sign in to your MEGA Pro account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "microsoft-copilot-pro",
+    "name": "Microsoft Copilot Pro",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.microsoft.com/en-gb/microsoft-365-copilot/about-microsoft-copilot-pro",
+    "support_email": null,
+    "refund_policy": "Check Microsoft subscription terms; refund window may be limited.",
+    "steps_merchant": [
+      "Sign in to your Microsoft Copilot Pro account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://docs.midjourney.com/hc/en-us/articles/27868888211213-Turning-Off-Automatic-Renewals",
+    "support_email": "billing@midjourney.com",
+    "refund_policy": "Access/GPU time remains until period ends after cancelling; check official docs for any refund option.",
+    "steps_merchant": [
+      "Sign in to your Midjourney account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "minecraft-realms",
+    "name": "Minecraft Realms",
+    "category": "Gaming",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.minecraft.net/hc/en-us/articles/35758234749581",
+    "support_email": null,
+    "refund_policy": "Realms subscription not typically eligible for full/partial refunds.",
+    "steps_merchant": [
+      "Sign in to your Minecraft Realms account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.miro.com/hc/en-us/articles/360011986179-Cancel-your-Miro-subscription",
+    "support_email": null,
+    "refund_policy": "No refunds for unused time; paid access until end of billing period.",
+    "steps_merchant": [
+      "Sign in to your Miro account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "monday-com",
+    "name": "Monday.com",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://support.monday.com/hc/en-us/articles/24256854535570-How-to-cancel-a-monday-product",
+    "support_email": null,
+    "refund_policy": "New customers may have 30-day prorated refund eligibility; existing-customer terms differ - check official refund article.",
+    "steps_merchant": [
+      "Sign in to your Monday.com account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://mullvad.net/en/help/faq",
+    "support_email": "support@mullvadvpn.net",
+    "refund_policy": "14-day money-back guarantee except cash/crypto per official FAQ.",
+    "steps_merchant": [
+      "Sign in to your Mullvad VPN account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ndtv-profit",
+    "name": "NDTV Profit",
+    "category": "News",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.ndtvprofit.com/terms-of-use",
+    "support_email": null,
+    "refund_policy": "Official terms: no credit/refunds/prorated billing; subscription once made cannot be cancelled during period; all payments final/non-refundable, duplicate charge exception up to 21 working days.",
+    "steps_merchant": [
+      "Sign in to the official NDTV Profit app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "newslaundry-subscription",
+    "name": "Newslaundry Subscription",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.newslaundry.com/terms-of-services",
+    "support_email": "subscription@newslaundry.com",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Newslaundry Subscription app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "nobroker-plans",
+    "name": "NoBroker Plans",
+    "category": "Shopping",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.nobroker.in/owner/nri-plans",
+    "support_email": "hello@nobroker.in",
+    "refund_policy": "MoneyBack refunds only if plan conditions met (e.g. claim window and proof); other plans may not refund. Read plan terms shown at purchase.",
+    "steps_merchant": [
+      "Open the official NoBroker Plans app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "obsidian-sync",
+    "name": "Obsidian Sync",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check official terms before publishing.",
+    "steps_merchant": [
+      "Sign in to your Obsidian Sync account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "olx-premium",
+    "name": "OLX Premium / Packages",
+    "category": "Shopping",
+    "difficulty": "Medium",
+    "cancel_url": "https://help.olx.in/hc/en-us/articles/40750877530013-Auto-Renewal-Subscription",
+    "support_email": null,
+    "refund_policy": "Cancelling auto-renewal stops future charges, current package stays till expiry and is not refunded by that action; packages generally non-refundable per help pages.",
+    "steps_merchant": [
+      "Open the official OLX Premium / Packages app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "onecard",
+    "name": "OneCard",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.getonecard.app/legal/appdeleteblog/",
+    "support_email": "help@getonecard.app",
+    "refund_policy": "Card account closure after clearing dues/EMIs; closure charges may apply if cancelled within 6 months of activation per MITC. Excess/refund after closure to verified bank account.",
+    "steps_merchant": [
+      "Download statements/reports from OneCard and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "outlook-subscription",
+    "name": "Outlook Subscription",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://subscription.outlookindia.com/mobile/terms.html",
+    "support_email": "yourhelpline@outlookindia.com",
+    "refund_policy": "Official terms: cancellation request will not be entertained once assured free gift has been dispatched.",
+    "steps_merchant": [
+      "Sign in to the official Outlook Subscription app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "oyo-wizard",
+    "name": "OYO Wizard",
+    "category": "Travel",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.oyorooms.com/wizard/",
+    "support_email": null,
+    "refund_policy": "Official Wizard terms state membership is non-transferable and non-refundable once purchased; validity depends on tier. Do not renew if unwanted.",
+    "steps_merchant": [
+      "Open the official OYO Wizard app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "paytm-first",
+    "name": "Paytm First",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://paytm.com/offer/kfc",
+    "support_email": null,
+    "refund_policy": "Official Paytm offer FAQ says First membership cannot be cancelled or refunded after purchase; turn off auto-renewal in app if shown to stop future renewal.",
+    "steps_merchant": [
+      "Open the official Paytm First app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "pcloud",
+    "name": "pCloud",
+    "category": "Cloud",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.pcloud.com/article/upgrading-downgrading-canceling",
+    "support_email": "support@pcloud.com",
+    "refund_policy": "Cancellation applies next billing period; cancelling is not a refund request. Terms mention 14-day money-back guarantee - check terms.",
+    "steps_merchant": [
+      "Sign in to your pCloud account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "pharmeasy-plus",
+    "name": "PharmEasy Plus",
+    "category": "Fitness",
+    "difficulty": "Medium",
+    "cancel_url": "https://pharmeasy.in/help/pharmeasy-plus-43000566797/can-i-cancel-my-pharmeasy-plus-membership-after-i-have-purchased-it--43000562803",
+    "support_email": null,
+    "refund_policy": "Official help pages conflict: one says cancel anytime via customer care with refund based on duration/purchase date, another says cannot cancel. Ask care in writing and keep reply.",
+    "steps_merchant": [
+      "Open the official PharmEasy Plus app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "pocket-fm",
+    "name": "Pocket FM",
+    "category": "Music",
+    "difficulty": "Easy",
+    "cancel_url": "https://pocketfm.com/support/refunds-and-billing",
+    "support_email": "care@pocketfm.com",
+    "refund_policy": "Official support page: cancelling stops future renewals and does not refund a charge already gone through.",
+    "steps_merchant": [
+      "Sign in to the official Pocket FM app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "practo-plus",
+    "name": "Practo Plus",
+    "category": "Fitness",
+    "difficulty": "Medium",
+    "cancel_url": "https://infinity.practo.com/",
+    "support_email": null,
+    "refund_policy": "Practo Plus Infinity page says cancel after 3 months with pro-rata refund if no OPD/IPD benefits used; check current plan terms in app as page may be dated.",
+    "steps_merchant": [
+      "Open the official Practo Plus app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "private-internet-access",
+    "name": "Private Internet Access",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://helpdesk.privateinternetaccess.com/hc/en-us/articles/46565550505627-How-Do-I-Cancel-My-Subscription",
+    "support_email": "support@privateinternetaccess.com",
+    "refund_policy": "30-day money-back guarantee for eligible website purchases; app-store purchases excluded.",
+    "steps_merchant": [
+      "Sign in to your Private Internet Access account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "quackquack",
+    "name": "QuackQuack",
+    "category": "Matrimony",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.quackquack.in/v2/help/upgrade_payments.php",
+    "support_email": "wecare@quackquack.in",
+    "refund_policy": "Stop auto-renewal in Settings > My Orders > Manage Payments for direct/card/Paytm, or in Apple/Google store; full refund only if cancelled within 3 working days and service unused per terms summaries.",
+    "steps_merchant": [
+      "Check who bills you for QuackQuack: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "roblox-premium",
+    "name": "Roblox Premium",
+    "category": "Gaming",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check Roblox/platform terms before publishing.",
+    "steps_merchant": [
+      "Sign in to your Roblox Premium account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.runwayml.com/hc/en-us/articles/21668396605971-How-do-I-cancel-my-plan",
+    "support_email": null,
+    "refund_policy": "Access retained until end of billing cycle; cancelling does not itself trigger immediate refund.",
+    "steps_merchant": [
+      "Sign in to your Runway account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "scripbox",
+    "name": "Scripbox",
+    "category": "Finance",
+    "difficulty": "Medium",
+    "cancel_url": "https://scripbox.com/pricing",
+    "support_email": "help@scripbox.com",
+    "refund_policy": "Cancel subscription anytime, access stops at period end; advance-paid unutilised periods refunded pro-rata within 2 weeks after period end, discount/trial conditions apply.",
+    "steps_merchant": [
+      "Open the official Scripbox app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "scroll-membership",
+    "name": "Scroll Membership",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://scroll.in/terms",
+    "support_email": "support@scroll.in",
+    "refund_policy": "Official terms: refunds only within first week of subscription by writing to support@scroll.in from subscribed email; processed in 5-7 business days.",
+    "steps_merchant": [
+      "Sign in to the official Scroll Membership app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "slice",
+    "name": "Slice",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://help.slice.bank.in/support/solutions/articles/84000392208-what-are-the-steps-to-close-my-account-with-slice-",
+    "support_email": "help@slice.bank.in",
+    "refund_policy": "Account closure permanent, closed in 24 hours after request/checks per help page; clear dues first and do not expect reapply option.",
+    "steps_merchant": [
+      "Download statements/reports from Slice and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "snap-fitness-india",
+    "name": "Snap Fitness India",
+    "category": "Fitness",
+    "difficulty": "Hard",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "No India-specific official cancel terms verified; membership is via home club/franchise, so follow signed agreement and give written notice to home club.",
+    "steps_merchant": [
+      "Read your signed Snap Fitness India home-club agreement for notice period, freeze/transfer and refund clauses.",
+      "Give written cancellation/non-renewal notice to your home club and keep stamped copy/email proof.",
+      "Ask in writing about final dues, auto-debit stop date and any refund eligibility.",
+      "Check bank/card/UPI mandates separately and monitor next statement; do not pay anyone outside official club channels to cancel."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "stage",
+    "name": "STAGE",
+    "category": "OTT",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.stage.in/en/faq",
+    "support_email": "support@stage.in",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official STAGE app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "stockedge",
+    "name": "StockEdge",
+    "category": "Finance",
+    "difficulty": "Easy",
+    "cancel_url": "https://stockedge.com/faq/plans-payments/cancellations-refunds",
+    "support_email": "support@stockedge.com",
+    "refund_policy": "Amount once paid generally non-refundable; cancelling stops auto-renewal, benefits until expiry (research-service early-exit rules may differ).",
+    "steps_merchant": [
+      "Sign in to your StockEdge account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "storytel-india",
+    "name": "Storytel India",
+    "category": "Music",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.storytel.com/hc/en-001/articles/360010486719-Cancel-your-subscription",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Storytel India app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "study-iq",
+    "name": "Study IQ",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": null,
+    "support_email": "support@studyiq.com",
+    "refund_policy": "Refund/cancellation policy not verified on retrieved official page - check course terms before publishing.",
+    "steps_merchant": [
+      "Check your Study IQ course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "sun-direct",
+    "name": "Sun Direct",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.sundirect.in/terms-and-conditions",
+    "support_email": null,
+    "refund_policy": "Official terms: no cancellation once an online top-up transaction completes; technical/duplicate-charge refunds assessed case-by-case, up to 10 working days if approved.",
+    "steps_merchant": [
+      "Sign in to the official Sun Direct app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.surfshark.com/hc/en-us/articles/360003069694-How-to-cancel-auto-renewal-for-your-Surfshark-subscription",
+    "support_email": null,
+    "refund_policy": "Cancelling auto-renewal does not grant refund for unused period; access until period ends.",
+    "steps_merchant": [
+      "Sign in to your Surfshark account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "tally-prime",
+    "name": "TallyPrime",
+    "category": "SaaS",
+    "difficulty": "Medium",
+    "cancel_url": "https://tallysolutions.com/tallyprime-subscription-auto-renewal-faq/",
+    "support_email": "support@tallysolutions.com",
+    "refund_policy": "Cancel anytime in My Subscription, effective next renewal cycle; subscription plans non-refundable for current period.",
+    "steps_merchant": [
+      "Export/download your data and invoices from TallyPrime before cancelling.",
+      "Open official account/subscription/billing settings and cancel or downgrade to free, choosing end-of-cycle if offered.",
+      "Save confirmation email/screenshot showing end date and next charge status.",
+      "Check card/UPI mandates separately and monitor next statement for unexpected renewal."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "tata-1mg-care-plan",
+    "name": "Tata 1mg Care Plan",
+    "category": "Fitness",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.1mg.com/subscription-plan/subscriptions",
+    "support_email": null,
+    "refund_policy": "Fee is non-recurring per official page; cancel before using any benefit for full refund, no cancellation/refund after using a benefit.",
+    "steps_merchant": [
+      "Open the official Tata 1mg Care Plan app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "the-news-minute-membership",
+    "name": "The News Minute Membership",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": "https://www.thenewsminute.com/terms-and-conditions",
+    "support_email": "subs@thenewsminute.com",
+    "refund_policy": "Official terms: membership payments are non-refundable; cancel by request to members@thenewsminute.com.",
+    "steps_merchant": [
+      "Sign in to the official The News Minute Membership app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "the-quint-membership",
+    "name": "The Quint Membership",
+    "category": "News",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.thequint.com/membership/faq",
+    "support_email": "TQMembersOnly@thequint.com",
+    "refund_policy": "Official FAQ: membership payments non-refundable after 2 working days; within 2 working days mistaken payments may be cancelled/refunded; cancel from profile, active till expiry.",
+    "steps_merchant": [
+      "Sign in to the official The Quint Membership app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "the-wire-membership",
+    "name": "The Wire Membership",
+    "category": "News",
+    "difficulty": "Medium",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official The Wire Membership app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "times-of-india-toi-plus",
+    "name": "Times of India TOI+",
+    "category": "News",
+    "difficulty": "Hard",
+    "cancel_url": "https://timesofindia.indiatimes.com/toi-plus/faq",
+    "support_email": "toipluscare@timesinternet.in",
+    "refund_policy": "Official FAQ: free trial or paid membership cannot be cancelled and refunded before subscription period runs out.",
+    "steps_merchant": [
+      "Sign in to the official Times of India TOI+ app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "tinder-plus-india",
+    "name": "Tinder Plus India",
+    "category": "Matrimony",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.help.tinder.com/hc/en-us/articles/115003554466-Cancel-your-subscription",
+    "support_email": null,
+    "refund_policy": "Cancel where billed (Apple/Google/Tinder.com); deleting app does not cancel. Most purchases non-refundable, limited 14-day review for direct purchases per help pages.",
+    "steps_merchant": [
+      "Check who bills you for Tinder Plus India: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "toppr",
+    "name": "Toppr",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": null,
+    "support_email": null,
+    "refund_policy": "Not verified from official source - check official terms before publishing.",
+    "steps_merchant": [
+      "Check your Toppr course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "trello-premium",
+    "name": "Trello Premium",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://support.atlassian.com/trello/docs/change-or-cancel-your-trello-plan/",
+    "support_email": null,
+    "refund_policy": "Workspace becomes free at end of billing period; refunds available within first 30 days of upgrading per Atlassian billing article.",
+    "steps_merchant": [
+      "Sign in to your Trello Premium account on the official website/app with the account that paid.",
+      "Open Account / Settings, then Billing, Subscription or Plan (exact label varies).",
+      "Choose Cancel, Cancel auto-renewal, Downgrade to Free, or contact support if no self-serve cancel option is shown, and confirm.",
+      "Save the confirmation and end date; if you paid via UPI AutoPay/app store, also check that mandate/store subscription is stopped."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "trulymadly",
+    "name": "TrulyMadly",
+    "category": "Matrimony",
+    "difficulty": "Easy",
+    "cancel_url": "https://trulymadly.com/terms",
+    "support_email": "contact@trulymadly.com",
+    "refund_policy": "Auto-renewing premium: cancel direct purchase in profile payment settings or in Apple/Google store; no prorated refund, access till paid period end.",
+    "steps_merchant": [
+      "Check who bills you for TrulyMadly: Apple, Google Play, or the service directly (receipt/order ID).",
+      "Cancel in that same place at least 24 hours before renewal; deleting the app/profile does not cancel billing.",
+      "Confirm the subscription shows cancelled with an end date and save a screenshot.",
+      "Monitor the next statement and check UPI/card mandates separately; never share OTP/PIN with anyone claiming to cancel for you."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "uber-one-india",
+    "name": "Uber One India",
+    "category": "Travel",
+    "difficulty": "Easy",
+    "cancel_url": "https://help.uber.com/riders/article/canceling-my-uber-one-membership?nodeId=d44daf3d-4c96-44fd-9cb4-09252db29e8c",
+    "support_email": null,
+    "refund_policy": "Cancel in app up to 48 hours before next payment to avoid charge; benefits usually run to end of paid period, trial benefits may end on cancellation. Check official help for your plan.",
+    "steps_merchant": [
+      "Open the official Uber One India app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "upstox",
+    "name": "Upstox",
+    "category": "Finance",
+    "difficulty": "Hard",
+    "cancel_url": "https://upstox.com/help-center/251173/",
+    "support_email": "support@upstox.com",
+    "refund_policy": "Account closure, not subscription refund: clear holdings/positions/dues/SIPs, download reports; closure review 3-4 working days per help centre.",
+    "steps_merchant": [
+      "Download statements/reports from Upstox and note holdings, balance, dues, SIPs/mandates and open positions.",
+      "Clear/transfer holdings and dues, cancel SIPs and recurring mandates separately where applicable.",
+      "Submit closure/cancel request only through the official app/website/help route and complete verification there.",
+      "Save closure confirmation/ticket number and monitor bank/card statements; never share OTP/PIN/password with callers."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "urban-company-uc-plus",
+    "name": "Urban Company UC Plus",
+    "category": "Shopping",
+    "difficulty": "Medium",
+    "cancel_url": "https://pro.urbanclap.com/helpcenter",
+    "support_email": "help@urbancompany.com",
+    "refund_policy": "Check UC Plus terms in app/help centre before renewal; no clear public refund rule verified in search, so ask support in writing and keep reply.",
+    "steps_merchant": [
+      "Open the official Urban Company UC Plus app/website and sign in to the account used for purchase.",
+      "Go to profile/account/subscription or billing section and cancel/turn off auto-renew; if no self-serve option, contact official support in writing.",
+      "Confirm cancellation and save confirmation/screenshot with the end/renewal date.",
+      "Check bank/UPI/card mandates separately and monitor the next statement; never share OTP/PIN with anyone."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "videocon-d2h",
+    "name": "Videocon d2h",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://www.d2h.com/contact-us.html",
+    "support_email": null,
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Videocon d2h app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "vision-ias",
+    "name": "Vision IAS",
+    "category": "EdTech",
+    "difficulty": "Hard",
+    "cancel_url": "https://visionias.in/refund/",
+    "support_email": "enquiry@visionias.in",
+    "refund_policy": "Once enrolled, fee generally not refunded/transferred; course change may deduct min 25% admin charges; extra-payment refunds within 15 days after proof.",
+    "steps_merchant": [
+      "Check your Vision IAS course/plan terms and payment receipt for cancellation window and refund rules.",
+      "Raise cancellation/refund request through official support/contact channel from registered email/mobile, with order/invoice details.",
+      "Ask for written confirmation of cancellation, auto-renewal stop and any refund decision.",
+      "If paid via UPI AutoPay/EMI/app store, separately check that mandate/EMI/store subscription status."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "vyapar",
+    "name": "Vyapar",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://vyaparapp.in/privacy",
+    "support_email": null,
+    "refund_policy": "Refund request within 7 days of purchase for 100% money back on purchases of 1 year or more; processing up to 7 business days per official policy page.",
+    "steps_merchant": [
+      "Export/download your data and invoices from Vyapar before cancelling.",
+      "Open official account/subscription/billing settings and cancel or downgrade to free, choosing end-of-cycle if offered.",
+      "Save confirmation email/screenshot showing end date and next charge status.",
+      "Check card/UPI mandates separately and monitor next statement for unexpected renewal."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "watcho",
+    "name": "Watcho",
+    "category": "OTT",
+    "difficulty": "Medium",
+    "cancel_url": "https://watchopedia.watcho.com/terms-of-use",
+    "support_email": "hello@watcho.com",
+    "refund_policy": "Check official terms; not verified on the official page checked.",
+    "steps_merchant": [
+      "Sign in to the official Watcho app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "you-broadband",
+    "name": "You Broadband",
+    "category": "Telecom",
+    "difficulty": "Hard",
+    "cancel_url": "https://itapps.youbroadband.in/default/homeuser/faq.jsp",
+    "support_email": "customercare@youbroadband.co.in",
+    "refund_policy": "Official FAQ/terms: subscription fee and one-time payments are not refunded; modem deposit refunded after modem return and dues adjustment.",
+    "steps_merchant": [
+      "Sign in to the official You Broadband app or website with the account that was billed.",
+      "Open Account / Profile / Subscription (or service) settings and look for Manage, Cancel, Turn off auto-renew or Disconnection.",
+      "Confirm cancellation/disconnection and save the confirmation, reference number or screenshot; check the end date shown.",
+      "If billed via Google Play, Apple, Amazon or a telecom/partner bundle, cancel with that biller instead, and also revoke any UPI AutoPay/card mandate in your payment app."
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "zoho-books",
+    "name": "Zoho Books",
+    "category": "SaaS",
+    "difficulty": "Easy",
+    "cancel_url": "https://www.zoho.com/store/customer/cancel-subscription.html",
+    "support_email": null,
+    "refund_policy": "Cancel downgrades to Free Edition; refund full within first month (monthly) or 45 days (annual), forgotten renewal within 5 business days monthly/15 days annual per refund policy.",
+    "steps_merchant": [
+      "Export/download your data and invoices from Zoho Books before cancelling.",
+      "Open official account/subscription/billing settings and cancel or downgrade to free, choosing end-of-cycle if offered.",
+      "Save confirmation email/screenshot showing end date and next charge status.",
+      "Check card/UPI mandates separately and monitor next statement for unexpected renewal."
+    ],
+    "last_verified": "2026-12-31"
   }
 ];

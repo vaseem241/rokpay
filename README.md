@@ -1,6 +1,6 @@
 # RokPay — UPI AutoPay & Subscription Kill-Switch
 
-Free, zero-login, browser-only directory of 108 Indian subscriptions (paginated, 10 per page by default) with dual-layer cancellation guides:
+Free, zero-login, browser-only directory of 233 Indian subscriptions (paginated, 10 per page by default) with dual-layer cancellation guides:
 1. Cancel at the merchant (official steps + official link + copyable email template).
 2. Revoke the UPI AutoPay mandate (PhonePe / Google Pay / Paytm / BHIM + NPCI UPI Help).
 
